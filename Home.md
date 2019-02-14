@@ -1,0 +1,1 @@
+# python-rucaptcha library wiki
